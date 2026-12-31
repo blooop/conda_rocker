@@ -22,10 +22,10 @@ class CondaExtension(RockerExtension):
         ).decode("utf-8")
 
     def invoke_after(self, cliargs) -> typing.Set[str]:
-        return set(["user"])
+        return {"user"}
 
     def required(self, cliargs) -> typing.Set[str]:
-        return set(["user"])
+        return {"user"}
 
     @staticmethod
     def register_arguments(parser, defaults=None):
